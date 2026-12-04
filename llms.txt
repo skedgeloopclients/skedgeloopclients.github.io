@@ -4,31 +4,32 @@ SKEdgeloop is a one-person web studio building custom websites and CMS for hospi
 
 ## What we do
 
-- Web design and development (React, Next.js)
-- E-commerce (Shopify, headless storefronts)
-- Custom CMS
-- Marketing sites
-- Rebuild and migration
-- SEO and Core Web Vitals
-- AI systems and automation
+- [Web design and development](https://skedgeloop.loc.cc/services)
+- [E-commerce and Shopify builds](https://skedgeloop.loc.cc/services)
+- [Custom CMS](https://skedgeloop.loc.cc/services)
+- [Marketing sites](https://skedgeloop.loc.cc/services)
+- [Rebuild and migration](https://skedgeloop.loc.cc/services)
+- [SEO and Core Web Vitals](https://skedgeloop.loc.cc/services)
+- [AI systems and automation](https://skedgeloop.loc.cc/ai-systems)
 
 ## Pricing
 
 - Landing page from $1,200
 - Marketing site from $2,400
 - CMS build from $4,000
+- [See full pricing](https://skedgeloop.loc.cc/pricing)
 
 ## Key pages
 
-- Home: https://skedgeloop.loc.cc/
-- Services: https://skedgeloop.loc.cc/services
-- Work: https://skedgeloop.loc.cc/work
-- Case studies: https://skedgeloop.loc.cc/case-studies
-- Pricing: https://skedgeloop.loc.cc/pricing
-- Insights: https://skedgeloop.loc.cc/insights
-- FAQ: https://skedgeloop.loc.cc/faq
-- Contact: https://skedgeloop.loc.cc/contact
+- [Home](https://skedgeloop.loc.cc/)
+- [Services](https://skedgeloop.loc.cc/services)
+- [Work](https://skedgeloop.loc.cc/work)
+- [Case studies](https://skedgeloop.loc.cc/case-studies)
+- [Pricing](https://skedgeloop.loc.cc/pricing)
+- [Insights](https://skedgeloop.loc.cc/insights)
+- [FAQ](https://skedgeloop.loc.cc/faq)
+- [Contact](https://skedgeloop.loc.cc/contact)
 
 ## Contact
 
-Email skedgeloop@gmail.com or book a 15-minute call at https://cal.com/skedgeloop/discovery
+Email [skedgeloop@gmail.com](mailto:skedgeloop@gmail.com) or [book a 15-minute call](https://cal.com/skedgeloop/discovery).

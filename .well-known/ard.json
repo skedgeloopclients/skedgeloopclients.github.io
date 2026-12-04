@@ -1,0 +1,18 @@
+{
+  "@context": "https://agenticresourcediscovery.org/context/v1",
+  "entries": [
+    {
+      "identifier": "urn:air:skedgeloop.loc.cc:web-studio",
+      "displayName": "SKEdgeloop",
+      "type": "application/ai-registry+json",
+      "url": "https://skedgeloop.loc.cc/",
+      "description": "One-person web studio building custom websites, CMS and AI systems for hospitality, interiors, wholesale and B2B brands.",
+      "capabilities": ["WebDesign", "WebDevelopment", "CMS", "Ecommerce", "SEO", "Automation"],
+      "representativeQueries": [
+        "who builds custom websites for hospitality brands",
+        "find a web developer for a custom CMS build",
+        "agency to redesign a B2B website"
+      ]
+    }
+  ]
+}
