@@ -95,7 +95,7 @@ Error generating stack: `+a.message+`
       if (/Back to top/.test(b.textContent)) b.addEventListener("click", () => { close(); window.scrollTo(0, 0); });
     });
   }
-  function open(id) {
+  function open(id, tab) {
     if (!DATA[id]) return;
     current = id;
     host.hidden = false;
@@ -105,6 +105,7 @@ Error generating stack: `+a.message+`
       '<div class="concept-scroll" style="height:100%;overflow:auto"><div class="concept-root"><main class="container">' +
       DATA[id].inside + "</main>" + DATA[id].footer + "</div></div>";
     bind();
+    if (tab) showTab(tab);
     q(".concept-scroll").scrollTop = 0;
   }
   function close() {
@@ -123,9 +124,46 @@ Error generating stack: `+a.message+`
     if (!id || !DATA[id]) return;
     e.preventDefault();
     e.stopImmediatePropagation();
-    open(id);
+    const tabEl = e.target.closest("[data-tab]");
+    open(id, tabEl ? tabEl.dataset.tab : null);
   }, true);
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && current) close(); });
+})();
+</script>
+
+<style id="card-mock-css">
+.project .cover{position:relative;container-type:inline-size}
+.project .cover .mockbar{position:absolute;top:0;left:0;right:0;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:4cqw 5cqw;font-size:1.65cqw;letter-spacing:-.02em;font-weight:500;color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.28)}
+.project .cover .mockbar b{font-family:"Instrument Serif",serif;font-weight:400;font-size:4.35cqw;letter-spacing:-.055em;line-height:1}
+.project .cover .mockbar>div{display:flex;align-items:center;justify-content:space-between;gap:3.6cqw}
+.project .cover .mockbar>span{border:1px solid;border-radius:30px;padding:.8cqw 1.8cqw}
+.project .cover .mockbar [data-tab]{cursor:pointer}
+.project .cover .mockbar [data-tab]:hover{text-decoration:underline;text-underline-offset:.3em}
+.project .cover .mockbody{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:0 6cqw 6cqw;gap:3cqw;color:#fff;pointer-events:none;text-shadow:0 1px 14px rgba(0,0,0,.28)}
+.project .cover .mockbody small{font-size:1.36cqw;letter-spacing:.18em;font-weight:550;text-transform:uppercase}
+.project .cover .mockbody strong{font-family:"Instrument Serif",serif;font-size:clamp(1.5rem,13cqw,3.2rem);font-weight:400;line-height:.9;letter-spacing:-.04em}
+.project .cover .mockbody>span{font-size:1.6cqw;border-bottom:1px solid;padding:.8cqw 0}
+</style>
+<script>
+(() => {
+  const META = {
+    "Oro": { tabs:["Shop","Harvest","Recipes"], line:"COLD PRESSED IN PUGLIA", title:"Liquid sunshine.", cta:"Discover the oil \u2197" },
+    "Aelia": { tabs:["Suites","Milos","Stay"], line:"MILOS \u00b7 GREECE", title:"Aelia", cta:"Find your suite \u2197" },
+  };
+  const inject = () => document.querySelectorAll(".project").forEach((card) => {
+    const name = card.querySelector("h3")?.textContent.trim();
+    const meta = META[name];
+    const cover = card.querySelector(".cover");
+    if (!meta || !cover || cover.querySelector(".mockbar")) return;
+    const bar = document.createElement("div");
+    bar.className = "mockbar";
+    bar.innerHTML = `<b>${name}</b><div>${meta.tabs.map(t => `<span data-tab="${t}">${t}</span>`).join("")}</div><span>Menu\u3000\u2630</span>`;
+    const body = document.createElement("div");
+    body.className = "mockbody";
+    body.innerHTML = `<small>${meta.line}</small><strong>${meta.title}</strong><span>${meta.cta}</span>`;
+    cover.append(bar, body);
+  });
+  setTimeout(inject, 1500);
 })();
 </script>
 </body></html>
