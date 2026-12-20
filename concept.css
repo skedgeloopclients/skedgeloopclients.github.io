@@ -5,3 +5,4 @@
 .concept-root .mockbar b{font-family:Inter,Arial,sans-serif;font-weight:600;letter-spacing:-.045em}
 .concept-root .pill{background:#101113;color:#fff;border-color:#101113}
 .concept-root .label{color:#214CFF}
+.concept-root .sample button:last-child{color:#214CFF}

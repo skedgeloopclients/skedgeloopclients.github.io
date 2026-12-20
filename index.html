@@ -32,105 +32,6 @@ Error generating stack: `+a.message+`
   
 
 
-<div id="concept-overlay" hidden style="position:fixed;inset:0;z-index:9999;background:#fdfcf9"></div>
-<script src="/concept-data.js"></script>
-<script>
-(() => {
-  const DATA = window.CONCEPT_DATA || {};
-  const MAP = { "Oro": "grove", "Aelia": "tide" };
-  const host = document.getElementById("concept-overlay");
-  const shadow = host.attachShadow({ mode: "open" });
-  let current = null;
-  const q = (sel) => shadow.querySelector(sel);
-
-  function baseMock() {
-    if (!current) return null;
-    const doc = new DOMParser().parseFromString(DATA[current].inside, "text/html");
-    return doc.querySelector(".mock.live");
-  }
-  function setMock(el) {
-    const mock = q(".mock.live");
-    if (!mock || !el) return;
-    mock.replaceWith(document.importNode(el, true));
-    bindMock();
-  }
-  function showTab(label) {
-    if (!current) return;
-    const html = DATA[current].tabs[label];
-    if (!html) return;
-    const tpl = document.createElement("template");
-    tpl.innerHTML = html;
-    setMock(tpl.content.firstElementChild);
-  }
-  function restoreTab() { const base = baseMock(); if (base) setMock(base); }
-
-  function bindMock() {
-    const mock = q(".mock.live");
-    if (!mock) return;
-    mock.querySelectorAll(".mockbar button").forEach((b) => {
-      if (b.classList.contains("conceptMenu")) return;
-      b.addEventListener("click", () => showTab(b.textContent.trim()));
-    });
-    mock.querySelectorAll("button").forEach((b) => {
-      if (b.getAttribute("aria-label") === "Close panel") b.addEventListener("click", restoreTab);
-      else if (/\u2192$/.test(b.textContent.trim())) {
-        const target = b.textContent.replace(/\u2192$/, "").trim();
-        b.addEventListener("click", () => showTab(target));
-      }
-    });
-  }
-  function bind() {
-    bindMock();
-    shadow.querySelectorAll('a[href*="page=work"]').forEach((a) =>
-      a.addEventListener("click", (e) => { e.preventDefault(); close(); }));
-    shadow.querySelectorAll(".next a").forEach((a) =>
-      a.addEventListener("click", (e) => {
-        e.preventDefault();
-        const id = ((a.getAttribute("href") || "").match(/id=([a-z]+)/) || [])[1];
-        if (id && DATA[id]) open(id); else close();
-      }));
-    shadow.querySelectorAll('a[href*="page=contact"], a.pill').forEach((a) =>
-      a.addEventListener("click", (e) => { e.preventDefault(); close(); location.href = "mailto:skedgeloop@gmail.com"; }));
-    [...shadow.querySelectorAll("button")].forEach((b) => {
-      if (/Back to top/.test(b.textContent)) b.addEventListener("click", () => { close(); window.scrollTo(0, 0); });
-    });
-  }
-  function open(id, tab) {
-    if (!DATA[id]) return;
-    current = id;
-    host.hidden = false;
-    document.documentElement.style.overflow = "hidden";
-    document.body.style.overflow = "hidden";
-    shadow.innerHTML = '<link rel="stylesheet" href="/concept.css">' +
-      '<div class="concept-scroll" style="height:100%;overflow:auto"><div class="concept-root"><main class="container">' +
-      DATA[id].inside + "</main>" + DATA[id].footer + "</div></div>";
-    bind();
-    if (tab) showTab(tab);
-    q(".concept-scroll").scrollTop = 0;
-  }
-  function close() {
-    current = null;
-    host.hidden = true;
-    document.documentElement.style.overflow = "";
-    document.body.style.overflow = "";
-    shadow.innerHTML = "";
-  }
-
-  document.addEventListener("click", (e) => {
-    const card = e.target.closest && e.target.closest(".project");
-    if (!card) return;
-    const name = card.querySelector("h3") && card.querySelector("h3").textContent.trim();
-    const id = MAP[name];
-    if (!id || !DATA[id]) return;
-    e.preventDefault();
-    e.stopImmediatePropagation();
-    const tabEl = e.target.closest("[data-tab]");
-    open(id, tabEl ? tabEl.dataset.tab : null);
-  }, true);
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && current) close(); });
-})();
-</script>
-
 <style id="card-mock-css">
 .project .cover{position:relative;container-type:inline-size}
 .project .cover .mockbar{position:absolute;top:0;left:0;right:0;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:4cqw 5cqw;font-size:1.65cqw;letter-spacing:-.02em;font-weight:500;color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.28)}
@@ -164,6 +65,23 @@ Error generating stack: `+a.message+`
     cover.append(bar, body);
   });
   setTimeout(inject, 1500);
+})();
+</script>
+
+<script>
+(() => {
+  const MAP = { "Oro": "oro", "Aelia": "aelia" };
+  document.addEventListener("click", (e) => {
+    const card = e.target.closest && e.target.closest(".project");
+    if (!card) return;
+    const name = card.querySelector("h3") && card.querySelector("h3").textContent.trim();
+    const id = MAP[name];
+    if (!id) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    const tabEl = e.target.closest("[data-tab]");
+    location.href = "/work/" + id + "/" + (tabEl ? "?tab=" + encodeURIComponent(tabEl.dataset.tab) : "");
+  }, true);
 })();
 </script>
 </body></html>
