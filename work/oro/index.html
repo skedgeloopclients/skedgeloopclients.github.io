@@ -46,17 +46,32 @@ sunshine.</strong><button>Discover the oil　↗</button></div></div><div class=
     t.innerHTML = base;
     mock.replaceWith(t.content.firstElementChild);
   };
+  const NAME = document.querySelector('.mock.live .mockbar b')?.textContent.trim() || 'Work';
+  const openMenu = () => {
+    restore();
+    const mock = document.querySelector('.mock.live');
+    if (!mock) return;
+    const menu = document.createElement('div');
+    menu.className = 'sample';
+    menu.innerHTML = '<button aria-label="Close panel">\u00d7</button><small>' + NAME + '</small>' +
+      Object.keys(TABS).map((l) => '<button>' + l + ' \u2197</button>').join('');
+    mock.appendChild(menu);
+  };
   document.addEventListener('click', (e) => {
     const b = e.target.closest('button');
     if (!b) return;
     const txt = b.textContent.trim();
-    if (b.closest('.mockbar') && !b.classList.contains('conceptMenu')) show(txt);
+    if (b.classList.contains('conceptMenu')) openMenu();
+    else if (b.closest('.mockbar')) show(txt);
     else if (b.getAttribute('aria-label') === 'Close panel') restore();
     else if (/\u2192$/.test(txt)) show(txt.replace(/\u2192$/, '').trim());
+    else if (/\u2197$/.test(txt)) show(txt.replace(/\u2197$/, '').trim());
     else if (/Back to top/.test(txt)) window.scrollTo({ top: 0, behavior: 'smooth' });
   });
-  const tab = new URLSearchParams(location.search).get('tab');
+  const params = new URLSearchParams(location.search);
+  const tab = params.get('tab');
   if (tab) show(tab);
+  if (params.get('menu')) openMenu();
 })();
 </script>
 </body>
