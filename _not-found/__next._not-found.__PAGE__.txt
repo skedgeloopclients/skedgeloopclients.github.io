@@ -1,0 +1,26 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/3qfy96eoyh-ek.js"
+4:"/_next/static/chunks/3mqbkqslrup4s.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:I[22016,["$3","$4"],""]
+c:I[97367,["$3","$4"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$3","$4"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3","$4"],"$12"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"intro-soft flex min-h-[78vh] items-center pb-24 pt-40","children":["$","div",null,{"className":"wrap text-center","children":[["$","p",null,{"className":"text-xs font-semibold uppercase tracking-[0.16em] text-[#214cff]","children":"404 · Off the sitemap"}],["$","h1",null,{"className":"mx-auto mt-5 max-w-4xl text-[clamp(48px,8vw,120px)] font-medium leading-[0.98] tracking-[-0.07em]","children":["Nothing on this"," ",["$","em",null,{"className":"font-serif-display font-normal italic","children":"shelf."}]]}],["$","p",null,{"className":"mx-auto mt-6 max-w-xl text-lg text-[#53565d]","children":"This page has moved or never existed — every destination in the studio now lives in the unified collection below."}],["$","div",null,{"className":"mt-8 flex flex-wrap justify-center gap-3","children":[["$","$Lb",null,{"href":"/","className":"pill pill-blue","children":"Back to homepage"}],["$","$Lb",null,{"href":"/work","className":"pill pill-outline","children":"See the work"}],["$","$Lb",null,{"href":"/services","className":"pill pill-outline","children":"Explore services"}],["$","$Lb",null,{"href":"/contact","className":"pill pill-outline","children":"Start a project"}]]}]]}]}],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$9"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Skedgeloop® — Independent Web Designer & Developer"}],["$","meta","1",{"name":"description","content":"Skedgeloop is an independent web design and development studio building custom websites and online stores for food, wine and lifestyle brands. Minimum project budget $1,499 USD."}],["$","meta","2",{"property":"og:title","content":"Skedgeloop® — Independent Web Designer & Developer"}],["$","meta","3",{"property":"og:description","content":"Custom websites and online stores for food, wine and lifestyle brands. Minimum budget $1,499 USD."}],["$","meta","4",{"property":"og:site_name","content":"SKEdgeloop"}],["$","meta","5",{"property":"og:image","content":"https://skedgeloop.loc.cc/images/vento.jpg"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"Skedgeloop® — Independent Web Designer & Developer"}],["$","meta","9",{"name":"twitter:description","content":"Custom websites and online stores for food, wine and lifestyle brands. Minimum budget $1,499 USD."}],["$","meta","10",{"name":"twitter:image","content":"https://skedgeloop.loc.cc/images/vento.jpg"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$9"}},"a":"$@15","u":"$@16","b":"gsKLN0ZduhLHO00hF4cvC"}
+e:null
+16:true
+9:300
+9:C
+15:0
+7:"$undefined"
+14:"$undefined"
+f:"$undefined"
