@@ -2,10 +2,10 @@
   "@context": "https://agenticresourcediscovery.org/context/v1",
   "entries": [
     {
-      "identifier": "urn:air:skedgeloop.loc.cc:web-studio",
+      "identifier": "urn:air:skedgeloop.cv:web-studio",
       "displayName": "SKEdgeloop",
       "type": "application/ai-registry+json",
-      "url": "https://skedgeloop.loc.cc/",
+      "url": "https://skedgeloop.cv/",
       "description": "One-person web studio building custom websites, CMS and AI systems for hospitality, interiors, wholesale and B2B brands.",
       "capabilities": ["WebDesign", "WebDevelopment", "CMS", "Ecommerce", "SEO", "Automation"],
       "representativeQueries": [
