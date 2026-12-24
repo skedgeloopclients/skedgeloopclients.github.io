@@ -6,7 +6,7 @@
       "displayName": "SKEdgeloop",
       "type": "application/ai-registry+json",
       "url": "https://skedgeloop.cv/",
-      "description": "One-person web studio building custom websites, online stores, CMS and AI systems for food, wine and lifestyle brands.",
+      "description": "One-person web studio building custom websites, online stores, CMS and AI systems for food and lifestyle brands.",
       "capabilities": ["WebDesign", "WebDevelopment", "CMS", "Ecommerce", "SEO", "Automation"],
       "representativeQueries": [
         "who builds custom websites for food and wine brands",
