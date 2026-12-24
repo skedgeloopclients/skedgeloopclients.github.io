@@ -6,10 +6,10 @@
       "displayName": "SKEdgeloop",
       "type": "application/ai-registry+json",
       "url": "https://skedgeloop.cv/",
-      "description": "One-person web studio building custom websites, CMS and AI systems for hospitality, interiors, wholesale and B2B brands.",
+      "description": "One-person web studio building custom websites, online stores, CMS and AI systems for food, wine and lifestyle brands.",
       "capabilities": ["WebDesign", "WebDevelopment", "CMS", "Ecommerce", "SEO", "Automation"],
       "representativeQueries": [
-        "who builds custom websites for hospitality brands",
+        "who builds custom websites for food and wine brands",
         "find a web developer for a custom CMS build",
         "agency to redesign a B2B website"
       ]
