@@ -1,8 +1,8 @@
-:HL["/_next/static/chunks/3xu8gp1mat2jx.css","style"]
+:HL["/_next/static/chunks/1b4oe9m3szffh.css","style"]
 :HL["/_next/static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/d902bc2bfdd0a4cb-s.p.1g73gv09-xcb6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"do-i-need-a-cms-for-my-website","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"insights","h":64,"c":"$Q2"}]]
-0:{"b":"myIaIo26sdHd9RRG6XPCQ","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"jyup-mKcsLqxfZHgUwR9z","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
